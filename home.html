@@ -14,9 +14,17 @@
     .box { border: 1px solid #05d9e8; padding: 16px 24px; margin-bottom: 20px; box-shadow: 0 0 12px rgba(5, 217, 232, 0.35); }
     a { color: #d1f7ff; }
     footer { text-align: center; padding: 20px; color: #7a7aa8; }
+    .navbar { position: sticky; top: 0; display: flex; justify-content: center; gap: 28px; padding: 14px; background: #1a0b3d; border-bottom: 1px solid #05d9e8; box-shadow: 0 0 14px rgba(255, 42, 109, 0.45); z-index: 10; }
+    .navbar a { color: #05d9e8; text-decoration: none; font-weight: bold; text-transform: uppercase; letter-spacing: 2px; }
+    .navbar a:hover { color: #ff2a6d; text-shadow: 0 0 8px #ff2a6d; }
   </style>
 </head>
 <body>
+  <nav class="navbar">
+    <a href="home.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="design-guide.md">Design Guide</a>
+  </nav>
   <header>
     <h1>TechTreasure Blog</h1>
     <p class="tagline">// digging up the best gems in tech</p>
